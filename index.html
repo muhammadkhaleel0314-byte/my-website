@@ -956,6 +956,12 @@ window.pdfjsLib = pdfjsLib;
       .card-13 .u-icon { background: rgba(167, 139, 250, 0.14); border: 1px solid rgba(167, 139, 250, 0.30); }
       .card-13 .u-action { color: #c4b5fd; }
 
+      /* --- 14. Apply Data --- */
+      .card-14 { background: linear-gradient(135deg, #164e63 0%, #0f172a 100%); }
+      .card-14:hover { border-color: #22d3ee; box-shadow: 0 10px 25px -5px rgba(34, 211, 238, 0.28); }
+      .card-14 .u-icon { background: rgba(34, 211, 238, 0.12); border: 1px solid rgba(34, 211, 238, 0.28); }
+      .card-14 .u-action { color: #67e8f9; }
+
       .u-card:hover .u-action span:last-child { transform: translateX(4px); transition: transform 0.2s ease; }
       #user-access-tab input[type="checkbox"]{width:18px;height:18px;accent-color:#38bdf8;cursor:pointer;}
       #user-access-tab button{cursor:pointer;}
@@ -1145,6 +1151,20 @@ window.pdfjsLib = pdfjsLib;
             <div>
               <div class="u-title">Name Status Report</div>
               <div class="u-desc">Name Status Report portal.</div>
+            </div>
+          </div>
+        </div>
+        <div class="u-action"><span>Open Portal</span> <span>→</span></div>
+      </a>
+
+      <!-- 14. Apply Data: Paste your portal URL in the link argument below. -->
+      <a href="#" onclick="return openMyLink(event,'applyData','PASTE_APPLY_DATA_LINK_HERE')" class="u-card card-14">
+        <div>
+          <div class="u-top">
+            <div class="u-icon">🗂️</div>
+            <div>
+              <div class="u-title">Apply Data</div>
+              <div class="u-desc">Apply Data portal.</div>
             </div>
           </div>
         </div>
@@ -3260,6 +3280,7 @@ function checkUserAccess(tabId, btnElement) {
     propertyDocumentReceiving: {label:'Property doucoumt reciving', icon:'🏠'},
     klpData:                  {label:'KLP Data', icon:'📊'},
     newMyLink:                 {label:'New My Link', icon:'🔗'},
+    applyData:                  {label:'Apply Data', icon:'🗂️'},
 
     // Outside My Links / Sidebar tools
     qrTab:         {label:'CNIC OCR & QR', icon:'🔳'},
@@ -3349,7 +3370,8 @@ function checkUserAccess(tabId, btnElement) {
       'card-10':'acmcAccount',
       'card-11':'propertyDocumentReceiving',
       'card-12':'klpData',
-      'card-13':'newMyLink'
+      'card-13':'newMyLink',
+      'card-14':'applyData'
     };
 
     Object.keys(cardAccessMap).forEach(cardClass=>{
